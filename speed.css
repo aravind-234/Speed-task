@@ -1,0 +1,81 @@
+.Flight{
+   
+    height: 70px;
+    width: 50px;
+    background-image: url(flight.ad.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-name: movebox ;
+    animation-duration: 0.50s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+
+}
+@keyframes movebox{
+    from{
+        margin-left: 0px;
+    }
+    to{
+        margin-left: 500px;
+    }
+}
+.Train{
+       height: 70px;
+    width: 50px;
+    background-image: url(Train.ad.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat;
+     animation-name: movebox ;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+
+}
+.Car{
+       height: 70px;
+    width: 50px;
+    background-image: url(Car.ad.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+     animation-name: movebox ;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+.Bus{
+       height: 70px;
+    width: 50px;
+    background-image: url(Bus.ad.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat;
+     animation-name: movebox ;
+    animation-duration: 7s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+.Bike{
+   height: 70px;
+    width: 50px;
+    background-image: url(BIke.ad.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat;
+     animation-name: movebox ;
+    animation-duration: 9s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.Cycle{   height: 70px;
+    width: 50px;
+    background-image: url(cycle.ad.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat;
+     animation-name: movebox ;
+    animation-duration: 12s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
